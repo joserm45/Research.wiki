@@ -1,1 +1,1 @@
-[Sintaxis](https://github.com/joserm45/Research/wiki/sintaxis)
+[Sintaxis](https://github.com/joserm45/Research/wiki/Sintaxis/_edit)
