@@ -9,3 +9,7 @@ _## Subtítulo con cursiva_
 <texto>Hola a todos!</texto>
 ***
 Podemos escribir todo lo que queramos.
+
+* Para hacer una lista
+
+1. Para hacer una enumeración
