@@ -1,9 +1,9 @@
 # Tech Document
-Bienvenido a nuestro Tech Document!
+**Bienvenido**
 
-_## Subtítulo con cursiva_
+##  _Subtítulo con cursiva_   
 
-**### Subtitulo 2 en negrita**
+### Subtitulo 2
 
 
 <texto>Hola a todos!</texto>
@@ -16,3 +16,4 @@ Podemos escribir todo lo que queramos.
 
 1. Para hacer una enumeración
 
+[Home](https://github.com/joserm45/Research/wiki/Home)
