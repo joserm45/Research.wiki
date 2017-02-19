@@ -1,0 +1,1 @@
+[Sintax](https://github.com/joserm45/Research/wiki/syntax)
