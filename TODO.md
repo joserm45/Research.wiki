@@ -10,7 +10,7 @@
 3. Crear una nueva página y poner un enlace que nos lleve a la página Estudiantes.
 
 4. Clonar la nueva página en "Deskstop"
-  - Editarla des de el World abriendo el repositorio en tu ordenador
+  - Editarla desde el World abriendo el repositorio en tu ordenador
 
 5. Sincronizar y mirar que todo este correcto.
    
