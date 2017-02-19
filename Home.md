@@ -5,5 +5,7 @@ _## Subtítulo con cursiva_
 
 **### Subtitulo 2 en negrita**
 
-Prueva
-<texto><frase>Hola a todos!</frase></texto>
+
+<texto>Hola a todos!</texto>
+***
+Podemos escribir todo lo que queramos.
