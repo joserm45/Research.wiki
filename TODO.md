@@ -6,6 +6,7 @@
 2. Crear un salto de página
   - Poner esta imagen debajo: https://www.citm.upc.edu/templates/default/img/logoCITM.png?v=2  
   - Poner un enlace con el nombre CITM y que nos lleve a está dirección: http://citm.fundacioupc.com
+  - Crear un texto en cursiva y negrita.
 
 3. Crear una nueva página y poner un enlace que nos lleve a la página Estudiantes.
 
